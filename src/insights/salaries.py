@@ -19,3 +19,4 @@ class ProcessSalaries(ProcessJobs):
         self, jobs: List[dict], salary: Union[str, int]
     ) -> List[Dict]:
         pass
+##
