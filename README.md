@@ -1,4 +1,4 @@
-# Project Job Insights 💼
+# Project Job Insights
 
 O **Project Job Insights** foi desenvolvido durante o curso da [Trybe](https://www.betrybe.com/), com o objetivo de praticar **Python**, **manipulação de dados** e **testes automatizados**.  
 A aplicação processa e analisa dados de vagas de emprego, permitindo a filtragem, contagem e busca de informações relevantes em arquivos CSV.
